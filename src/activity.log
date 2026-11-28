@@ -33395,3 +33395,4 @@ Commit #15554 | 2026-11-28 21:39:13 | 🗯️ | Provisioned additional nodes
 Commit #15555 | 2026-11-28 21:39:13 | 🎸 | Reorganized module exports
 Commit #15556 | 2026-11-28 21:39:13 | 💽 | Tree-shook unused exports
 Commit #15557 | 2026-11-28 21:39:13 | 🎯 | Instrumented key metrics
+Commit #15558 | 2026-11-28 21:39:13 | 🌜 | Reverted breaking change
