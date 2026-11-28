@@ -28424,3 +28424,4 @@ Commit #10583 | 2026-11-28 21:37:08 | 🌻 | Cleaned up deprecated methods
 Commit #10584 | 2026-11-28 21:37:08 | 🌏 | Improved vulnerability patches
 Commit #10585 | 2026-11-28 21:37:08 | 🌱 | Tree-shook unused exports
 Commit #10586 | 2026-11-28 21:37:08 | 🚀 | Improved metric collection
+Commit #10587 | 2026-11-28 21:37:08 | ✨ | Deprecated legacy endpoints
