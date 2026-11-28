@@ -30531,3 +30531,4 @@ Commit #12690 | 2026-11-28 21:37:59 | 🥇 | Added regression tests
 Commit #12691 | 2026-11-28 21:37:59 | 🥇 | Added pagination support
 Commit #12692 | 2026-11-28 21:37:59 | 🖨️ | Optimized query plans
 Commit #12693 | 2026-11-28 21:37:59 | 🗨️ | Backported security patches
+Commit #12694 | 2026-11-28 21:37:59 | 🎌 | Deprecated legacy endpoints
