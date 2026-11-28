@@ -28422,3 +28422,4 @@ Commit #10581 | 2026-11-28 21:37:08 | 💣 | Improved dependency injection
 Commit #10582 | 2026-11-28 21:37:08 | 🔌 | Audited permission changes
 Commit #10583 | 2026-11-28 21:37:08 | 🌻 | Cleaned up deprecated methods
 Commit #10584 | 2026-11-28 21:37:08 | 🌏 | Improved vulnerability patches
+Commit #10585 | 2026-11-28 21:37:08 | 🌱 | Tree-shook unused exports
