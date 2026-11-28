@@ -17,8 +17,13 @@
 
 <br>
 
-![Commits](https://img.shields.io/endpoint?style=for-the-badge&url=https://raw.githubusercontent.com/mkr-infinity/most-commited/main/badge.json)
-![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+⚠️ Disclaimer
+
+This repository is maintained solely for educational and technical experimentation. Automated commits represent synthetic test data, not genuine development activity.
+
+📜 All usage is subject to GitHub’s Terms of Service and Acceptable Use Policies.
+
+📩 For any concerns, please open an issue.
 
 <br>
 
