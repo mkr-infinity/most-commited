@@ -26715,3 +26715,4 @@ Commit #8874 | 2026-11-28 21:36:29 | 🥉 | Improved README structure
 Commit #8875 | 2026-11-28 21:36:29 | 💤 | Updated API documentation
 Commit #8876 | 2026-11-28 21:36:29 | 🗯️ | Consolidated scattered logic
 Commit #8877 | 2026-11-28 21:36:29 | 🛠️ | Reorganized module exports
+Commit #8878 | 2026-11-28 21:36:29 | 🌼 | Tree-shook unused exports
