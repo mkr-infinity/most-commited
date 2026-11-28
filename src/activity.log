@@ -49802,3 +49802,4 @@ Commit #31961 | 2026-11-28 21:48:07 | 💽 | Tree-shook unused exports
 Commit #31962 | 2026-11-28 21:48:07 | 💻 | Updated factory patterns
 Commit #31963 | 2026-11-28 21:48:07 | 🌜 | Added pagination support
 Commit #31964 | 2026-11-28 21:48:08 | 💽 | Squashed intermediate commits
+Commit #31965 | 2026-11-28 21:48:08 | 📌 | Reorganized module exports
