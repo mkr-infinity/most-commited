@@ -51947,3 +51947,4 @@ Commit #34106 | 2026-11-28 21:49:30 | ⛅ | Squashed intermediate commits
 Commit #34107 | 2026-11-28 21:49:30 | 🏴 | Improved transaction handling
 Commit #34108 | 2026-11-28 21:49:30 | 🏅 | Tested downgrade procedures
 Commit #34109 | 2026-11-28 21:49:30 | 💣 | Reverted breaking change
+Commit #34110 | 2026-11-28 21:49:30 | 🔄 | Tree-shook unused exports
