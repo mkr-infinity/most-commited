@@ -21132,3 +21132,4 @@ Commit #3291 | 2026-11-28 21:34:37 | ⭐ | Backported security patches
 Commit #3292 | 2026-11-28 21:34:37 | 🌈 | Added configuration guide
 Commit #3293 | 2026-11-28 21:34:37 | 💡 | Updated schema relations
 Commit #3294 | 2026-11-28 21:34:37 | 💢 | Patched cross-site scripting vulnerability
+Commit #3295 | 2026-11-28 21:34:37 | ⚗️ | Failed-over to standby region
