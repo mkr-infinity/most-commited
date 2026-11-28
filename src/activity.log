@@ -55356,3 +55356,4 @@ Commit #37515 | 2026-11-28 21:51:49 | 💤 | Staged rolling updates
 Commit #37516 | 2026-11-28 21:51:49 | 🥉 | Extracted reusable utilities
 Commit #37517 | 2026-11-28 21:51:49 | 🥉 | Configured structured logging
 Commit #37518 | 2026-11-28 21:51:49 | 📡 | Instrumented key metrics
+Commit #37519 | 2026-11-28 21:51:49 | 💽 | Deprecated legacy endpoints
