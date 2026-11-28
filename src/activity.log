@@ -43563,3 +43563,4 @@ Commit #25722 | 2026-11-28 21:44:22 | 🔒 | Tree-shook unused exports
 Commit #25723 | 2026-11-28 21:44:22 | 📌 | Revoked compromised tokens
 Commit #25724 | 2026-11-28 21:44:22 | 💥 | Brotli-compressed responses
 Commit #25725 | 2026-11-28 21:44:22 | 📎 | Added regression tests
+Commit #25726 | 2026-11-28 21:44:22 | 🔄 | Updated proxy settings
