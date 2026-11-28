@@ -28628,3 +28628,4 @@ Commit #10787 | 2026-11-28 21:37:13 | 📨 | Reverted breaking change
 Commit #10788 | 2026-11-28 21:37:13 | 📨 | Improved data serialization
 Commit #10789 | 2026-11-28 21:37:13 | 👌 | Improved Helm charts
 Commit #10790 | 2026-11-28 21:37:13 | 📋 | Improved README structure
+Commit #10791 | 2026-11-28 21:37:13 | 💧 | Reorganized module exports
