@@ -65817,3 +65817,4 @@ Commit #47976 | 2026-11-28 21:59:50 | 🏴 | Published beta builds
 Commit #47977 | 2026-11-28 21:59:50 | 💭 | Adjusted concurrency limits
 Commit #47978 | 2026-11-28 21:59:50 | 🔋 | Improved metric collection
 Commit #47979 | 2026-11-28 21:59:50 | 📎 | Improved request handling
+Commit #47980 | 2026-11-28 21:59:50 | 💽 | Tree-shook unused exports
