@@ -29,7 +29,7 @@ on:
       max_count:
         description: Maximum commits (random mode)
         required: true
-        default: "150"
+        default: "50"
         type: string
 
       folder:
