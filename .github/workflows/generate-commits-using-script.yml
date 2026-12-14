@@ -23,13 +23,13 @@ on:
       min_count:
         description: Minimum commits (random mode)
         required: true
-        default: "4"
+        default: "1"
         type: string
 
       max_count:
         description: Maximum commits (random mode)
         required: true
-        default: "50"
+        default: "69"
         type: string
 
       folder:
