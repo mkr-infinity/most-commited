@@ -98,8 +98,8 @@ jobs:
         env:
           COUNT_MODE: ${{ inputs.count_mode || 'random' }}
           FIXED_COUNT: ${{ inputs.count || '101' }}
-          MIN_COUNT: ${{ inputs.min_count || '4' }}
-          MAX_COUNT: ${{ inputs.max_count || '150' }}
+          MIN_COUNT: ${{ inputs.min_count || '2' }}
+          MAX_COUNT: ${{ inputs.max_count || '69' }}
         run: |
           COUNT=$(python3 - <<'PY'
           import os
